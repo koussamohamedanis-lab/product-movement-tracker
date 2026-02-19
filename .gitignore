@@ -1,0 +1,68 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+
+# Visual Studio project files
+*.csproj.user
+*.sln.docstates
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Rider
+.idea/
+*.sln.iml
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Nuget
+*.nupkg
+*.snupkg
+.nuget/
+
+# Build files
+project.lock.json
+project.assets.json
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# NUnit
+*.VisualState.xml
+TestResult.xml
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Others
+*.exe
+*.dll
+*.pdb
+*.config
+!App.config
+*.VisualState.xml
